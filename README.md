@@ -5,19 +5,19 @@ https://myoffice.accenture.com/:x:/r/personal/c_k_m_accenture_com/Documents/Docu
 This project demonstrates sales data analysis using Microsoft Excel.
 
 **Objectives**
-Analyze sales data
-Identify sales trends
-Understand customer purchasing patterns
-Generate business insights
+Analyze sales data,
+Identify sales trends,
+Understand customer purchasing patterns,
+Generate business insights.
 
 **Tools Used**
-Microsoft Excel
-Excel Formulas
-Pivot Tables
-Charts
+Microsoft Excel,
+Excel Formulas,
+Pivot Tables,
+Charts.
 
 **Skills Demonstrated**
-Data Cleaning
-Data Analysis
-Data Visualization
-Business Reporting
+Data Cleaning,
+Data Analysis,
+Data Visualization,
+Business Reporting.
